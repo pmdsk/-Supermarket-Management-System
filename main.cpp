@@ -205,6 +205,7 @@ void item ::SetAllValues(item *s) //Function that sets all initial values of ite
     s[31].stock=205;
     s[32].name="CASHEW COOKIES";
     s[32].unit="PACK";
+    
     s[32].type="EATABLES";
     s[32].price=300;
     s[32].stock=500;
